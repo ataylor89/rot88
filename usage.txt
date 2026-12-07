@@ -1,0 +1,96 @@
+Example usage
+=============
+
+Rot88.java
+----------
+
+Example 1:
+
+    # cd to the src directory
+    % cd ~/Github/rot88/src
+
+    # Compile the Java source code into bytecode
+    % javac Rot88.java ../lib/argparse/*.java
+
+    # Set the classpath
+    % export CLASSPATH=.:../lib
+
+    # Encrypt a message using the rot88 algorithm
+    % java Rot88 "hello world today is thursday" -e
+
+    # Encrypt a message using the rot88 algorithm, and write to cipher.txt
+    % java Rot88 "hello world today is thursday" -e -o cipher.txt
+
+    # Inspect cipher.txt
+    % cat cipher.txt
+
+    # Decrypt cipher.txt
+    % java Rot88 -i cipher.txt -d
+    hello world today is thursday
+
+Example 2:
+
+    # cd to the src directory
+    % cd ~/Github/rot88/src
+
+    # Compile the Java source code into bytecode
+    % javac Rot88.java ../lib/argparse/*.java
+
+    # Set the classpath
+    % export CLASSPATH=.:../lib
+
+    # Encrypt a message using the rot88 algorithm and use base64 encoding
+    % java Rot88 "hello world today is thursday" -e -b64
+    8oiBqPKIgaXyiIGs8oiBrPKIga/yiICg8oiBt/KIga/yiIGy8oiBrPKIgaTyiICg8oiBtPKIga/yiIGk8oiBofKIgbnyiICg8oiBqfKIgbPyiICg8oiBtPKIgajyiIG18oiBsvKIgbPyiIGk8oiBofKIgbk=
+
+    # Encrypt a message using the rot88 algorithm, use base64 encoding, and write to cipher.txt
+    % java Rot88 "hello world today is thursday" -e -b64 -o cipher.txt
+
+    # Inspect cipher.txt
+    % cat cipher.txt
+    8oiBqPKIgaXyiIGs8oiBrPKIga/yiICg8oiBt/KIga/yiIGy8oiBrPKIgaTyiICg8oiBtPKIga/yiIGk8oiBofKIgbnyiICg8oiBqfKIgbPyiICg8oiBtPKIgajyiIG18oiBsvKIgbPyiIGk8oiBofKIgbk=
+
+    # Decrypt cipher.txt
+    % java Rot88 -i cipher.txt -d -b64
+    hello world today is thursday
+
+rot88.py
+--------
+
+Example 1:
+
+    # cd to the src directory
+    % cd ~/Github/rot88/src
+
+    # Encrypt a message using the rot88 algorithm
+    % python rot88.py "hello world today is thursday"
+
+    # Encrypt a message using the rot88 algorithm and write to cipher.txt
+    % python rot88.py "hello world today is thursday" -o cipher.txt
+
+    # Inspect cipher.txt
+    % cat cipher.txt
+
+    # Decrypt cipher.txt
+    % python rot88.py -i cipher.txt
+    hello world today is thursday
+
+Example 2:
+
+    # cd to the src directory
+    % cd ~/Github/rot88/src
+
+    # Encrypt a message using the rot88 algorithm
+    % python rot88.py "hello world today is thursday" -e -b64
+    8oiBqPKIgaXyiIGs8oiBrPKIga/yiICg8oiBt/KIga/yiIGy8oiBrPKIgaTyiICg8oiBtPKIga/yiIGk8oiBofKIgbnyiICg8oiBqfKIgbPyiICg8oiBtPKIgajyiIG18oiBsvKIgbPyiIGk8oiBofKIgbk=
+
+    # Encrypt a message using the rot88 algorithm and write to cipher.txt
+    % python rot88.py "hello world today is thursday" -e -b64 -o cipher.txt
+
+    # Inspect cipher.txt
+    % cat cipher.txt
+    8oiBqPKIgaXyiIGs8oiBrPKIga/yiICg8oiBt/KIga/yiIGy8oiBrPKIgaTyiICg8oiBtPKIga/yiIGk8oiBofKIgbnyiICg8oiBqfKIgbPyiICg8oiBtPKIgajyiIG18oiBsvKIgbPyiIGk8oiBofKIgbk=
+
+    # Decrypt cipher.txt
+    % python rot88.py -i cipher.txt -d -b64
+    hello world today is thursday
