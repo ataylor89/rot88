@@ -1,0 +1,1 @@
+The current and latest version of rot88 is 1.0.0
